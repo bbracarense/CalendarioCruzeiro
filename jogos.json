@@ -513,8 +513,10 @@
     "visitante": "Internacional",
     "chave_unica": "BSA-38-Cruzeiro EC-SC Internacional",
     "local": "",
-    "status": "em andamento",
+    "status": "encerrado",
     "data_confirmada": true,
-    "utc_datetime": "2026-12-03T00:30:00Z"
+    "utc_datetime": "2026-12-03T00:30:00Z",
+    "gols_mandante": 3,
+    "gols_visitante": 2
   }
 ]
